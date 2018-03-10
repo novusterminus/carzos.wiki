@@ -7,7 +7,7 @@
 * Controller
 
 # Faz 2
-* Wireles
+* Wireless
 
 # Faz 3
 * Sensör
